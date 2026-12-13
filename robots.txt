@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yaxyobeka1304-sketch.github.io/meridian-sayt-/sitemap.xml
